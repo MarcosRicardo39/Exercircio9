@@ -12,6 +12,8 @@ namespace Exercircio9.Service
         {
             produto.Preco = produto.Preco * 2;
 
+            
+
         }
 
         public void MostrarResultado(Produto produto)
